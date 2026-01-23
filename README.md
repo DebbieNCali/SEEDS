@@ -4,7 +4,7 @@ An interactive web application that explains how to effectively implement AI at 
 
 ## What is SEEDS?
 
-SEEDS is a practical framework for implementing AI tools like Claude Code in your organization:
+SEEDS is a practical framework for implementing AI tools in your organization:
 
 - **S** - Specify Opportunity: Identify valuable work to invest AI into
 - **E** - Evaluate: Find the right AI tools to support you
@@ -24,9 +24,9 @@ SEEDS is a practical framework for implementing AI tools like Claude Code in you
 
 ## Features
 
-- Clean, modern, responsive design
+- Clean, modern, responsive design with Stanford University color scheme
 - Interactive navigation
-- Practical examples specific to Claude Code
+- Practical examples across different business functions
 - Tips and best practices for each phase
 - Mobile-friendly interface
 - Keyboard navigation support
@@ -39,16 +39,15 @@ SEEDS is a practical framework for implementing AI tools like Claude Code in you
 - Works offline once loaded
 - Fully responsive design
 
-## Getting Started with Claude Code
+## Use Cases
 
-This guide focuses on using Claude Code to implement AI in your development workflow. Claude Code can help with:
+This guide helps you implement AI across various functions:
 
-- Code review automation
-- Documentation generation
-- Bug triage and fixing
-- Test creation
-- Refactoring legacy code
-- And much more!
+- Customer service automation
+- Content creation and translation
+- Data analysis and predictive modeling
+- Process automation
+- Decision support and research synthesis
 
 ## License
 
